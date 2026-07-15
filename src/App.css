@@ -1,0 +1,101 @@
+/* Hide scrollbar */
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+.container {
+  position: relative;
+}
+
+/* Route Control Box */
+.route-box {
+  position: absolute;
+  top: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 340px;
+  background-color: rgba(255, 255, 255, 0.95);
+  padding: 16px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  z-index: 10;
+}
+
+/* Input fields */
+.route-box input {
+  width: 100%;
+  padding: 8px 12px;
+  font-size: 14px;
+  margin-bottom: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.route-box input:focus {
+  border-color: #007bff;
+}
+
+/* Route Info */
+.route-info {
+  margin: 10px 0;
+  font-size: 14px;
+  display: flex;
+  justify-content: space-between;
+}
+
+/* Buttons */
+.route-buttons {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.route-buttons button {
+  flex: 1;
+  padding: 8px 0;
+  font-size: 14px;
+  cursor: pointer;
+  border: none;
+  border-radius: 6px;
+  transition: background 0.2s;
+}
+
+.route-buttons button:hover {
+  opacity: 0.9;
+}
+
+.route-buttons button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.route-buttons .clear-btn {
+  background-color: #dc3545;
+  color: #fff;
+}
+
+.route-buttons button:not(.clear-btn) {
+  background-color: #007bff;
+  color: #fff;
+}
+
+/* Hint text */
+.hint {
+  font-size: 12px;
+  color: #555;
+  line-height: 1.4;
+}
